@@ -6,9 +6,11 @@ Export Otzdarva's Dead by Daylight builds, add-on tier list, and character info 
 
 **English** | [Русский](./README.ru.md)
 
-![Version](https://img.shields.io/badge/version-2.1.0-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
+[![Release](https://img.shields.io/github/v/release/IffyChan/otz-dbd-exporter)](https://github.com/IffyChan/otz-dbd-exporter/releases)
+[![License](https://img.shields.io/github/license/IffyChan/otz-dbd-exporter)](./LICENSE)
+![Platform](https://img.shields.io/badge/platform-Tampermonkey%20%7C%20Violentmonkey-2ea44f)
 ![Python](https://img.shields.io/badge/python-3.11+-blue)
+[![Install Userscript](https://img.shields.io/badge/install-userscript-orange)](https://raw.githubusercontent.com/IffyChan/otz-dbd-exporter/main/otz-export.user.js)
 
 </div>
 
@@ -16,6 +18,19 @@ Two tools sharing identical Markdown output:
 
 - **Userscript** (`otz-export.user.js`): floating panel directly on all three sites.
 - **Python CLI** (`otz_export.py`): offline cache with conditional HTTP checks (`ETag` / `Last-Modified`), schema health check, single-character packs, and bulk export.
+
+## Preview
+
+![Userscript panel on otzdarva-builds.com](./docs/preview.png)
+
+```text
+$ python otz_export.py check
+[OK     ] builds      patch=patch 10.2.2b (2026-11-22), killers=46, survivors=3, builds=213 | builds:0s(http=304), profiles:0s(http=304), meta:0s(http=304)
+[OK     ] addons      killers=45, addons=900 | addon-tierlist:0s(http=200)
+[OK     ] characters  killers=45, survivors=55, perks=323 | character-info:0s(http=200)
+
+ALL HEALTHY
+```
 
 ## Data Sources
 

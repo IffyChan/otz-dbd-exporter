@@ -6,9 +6,11 @@
 
 [English](./README.md) | **Русский**
 
-![Version](https://img.shields.io/badge/version-2.1.0-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
+[![Release](https://img.shields.io/github/v/release/IffyChan/otz-dbd-exporter)](https://github.com/IffyChan/otz-dbd-exporter/releases)
+[![License](https://img.shields.io/github/license/IffyChan/otz-dbd-exporter)](./LICENSE)
+![Platform](https://img.shields.io/badge/platform-Tampermonkey%20%7C%20Violentmonkey-2ea44f)
 ![Python](https://img.shields.io/badge/python-3.11+-blue)
+[![Install Userscript](https://img.shields.io/badge/install-userscript-orange)](https://raw.githubusercontent.com/IffyChan/otz-dbd-exporter/main/otz-export.user.js)
 
 </div>
 
@@ -16,6 +18,19 @@
 
 - **Юзерскрипт** (`otz-export.user.js`): панель прямо на всех трёх сайтах.
 - **Python CLI** (`otz_export.py`): кэш с условными HTTP-запросами (`ETag` / `Last-Modified`), проверка актуальности и схемы (`check`), универсальный `pack` и массовый экспорт.
+
+## Превью
+
+![Панель юзерскрипта на otzdarva-builds.com](./docs/preview.png)
+
+```text
+$ python otz_export.py check
+[OK     ] builds      patch=patch 10.2.2b (2026-11-22), killers=46, survivors=3, builds=213 | builds:0s(http=304), profiles:0s(http=304), meta:0s(http=304)
+[OK     ] addons      killers=45, addons=900 | addon-tierlist:0s(http=200)
+[OK     ] characters  killers=45, survivors=55, perks=323 | character-info:0s(http=200)
+
+ALL HEALTHY
+```
 
 ## Источники данных
 
