@@ -1,0 +1,14 @@
+{
+  "name": "otz-dbd-exporter",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Export Otzdarva's Dead by Daylight builds, add-on tier list, and character info as Markdown or JSON (userscript + Python CLI)",
+  "author": "IffyChan",
+  "license": "MIT",
+  "scripts": {
+    "test": "node tools/parity_test.js && python tools/parity_check.py && node tools/ui_test.js && node tools/ui_sources_test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1"
+  }
+}
