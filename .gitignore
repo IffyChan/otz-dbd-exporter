@@ -1,0 +1,9 @@
+.cache/
+.test/
+__pycache__/
+*.pyc
+node_modules/
+exports/
+dist/
+.env*
+.vscode/
