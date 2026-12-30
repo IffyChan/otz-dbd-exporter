@@ -6,7 +6,7 @@
 
 [English](./README.md) | **Русский**
 
-[![Release](https://img.shields.io/github/v/release/IffyChan/otz-dbd-exporter)](https://github.com/IffyChan/otz-dbd-exporter/releases)
+![Version](https://img.shields.io/badge/version-2.1.0-blue)
 [![License](https://img.shields.io/github/license/IffyChan/otz-dbd-exporter)](./LICENSE)
 ![Platform](https://img.shields.io/badge/platform-Tampermonkey%20%7C%20Violentmonkey-2ea44f)
 ![Python](https://img.shields.io/badge/python-3.11+-blue)
